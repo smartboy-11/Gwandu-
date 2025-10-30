@@ -1,0 +1,2 @@
+# Gwandu-
+Never trust anyone 
